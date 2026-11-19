@@ -19,7 +19,6 @@ def create_connection(db,user, password, host, port):
         print(f"Error connecting to PostgreSQL database: {e}")
         return None
 
-
 connection = create_connection(
     db=os.getenv("DB_NAME"),
     user=os.getenv("DB_USER"),
