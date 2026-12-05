@@ -1,4 +1,9 @@
+from pathlib import Path
 import boto3
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+
+s3_BUCKET = "ecommerce-data-pipeline-meenakshi"
 
 s3_client = boto3.client(
     "s3",
@@ -16,19 +21,6 @@ def upload_file_to_s3(file_path: str, bucket_name: str, s3_key: str) -> None:
         print(f"Error uploading file to S3: {e}")
         raise
 
-upload_file_to_s3(
-    "data/raw/Online Retail.xlsx",
-    "ecommerce-data-pipeline-meenakshi",
-    "raw/Online Retail.xlsx"
-)
-
-upload_file_to_s3(
-    "data/processed/retail_cleaned.parquet",
-    "ecommerce-data-pipeline-meenakshi",
-    "processed/retail_cleaned.parquet"
-)
-
-print("File upload process completed.")
 
 def list_s3_files(bucket_name: str) -> None:
     """List files in the specified S3 bucket."""
@@ -43,5 +35,17 @@ def list_s3_files(bucket_name: str) -> None:
         print(f"Error listing files in S3 bucket: {e}")
         raise
 
-list_s3_files("ecommerce-data-pipeline-meenakshi")
+def main() -> None:
+    raw_file= PROJECT_ROOT / "data" / "raw" / "Online Retail.xlsx"
+    processed_file= PROJECT_ROOT / "data" / "processed" / "retail_cleaned.parquet"
 
+    # Upload the raw file to S3
+    upload_file_to_s3(str(raw_file), s3_BUCKET, "raw/Online Retail.xlsx")
+
+    # Upload the processed file to S3
+    upload_file_to_s3(str(processed_file), s3_BUCKET, "processed/retail_cleaned.parquet")
+
+    list_s3_files(s3_BUCKET)
+
+if __name__ == "__main__":
+    main()    

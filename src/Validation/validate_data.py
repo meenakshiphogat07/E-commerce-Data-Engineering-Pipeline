@@ -1,7 +1,7 @@
 """Display the columns available in the retail dataset."""
 
 from pathlib import Path
-from clean_data import clean_data
+from src.transformation.clean_data import clean_data
 
 import pandas as pd
 
