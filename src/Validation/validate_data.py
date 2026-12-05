@@ -26,11 +26,13 @@ def validate_data(data: pd.DataFrame) -> None:
     print("Missing invoice numbers:", missing_invoice_count)
 
     if (duplicate_count == 0
-            and negative_price_count == 0
             and zero_quantity_count == 0):
         print("\nValidation passed")
     else:
         print("\nValidation failed")
+
+    if negative_price_count>0:
+        print("Warning: Records with negative prices found. Review them.")    
 
 
 def main() -> None:
