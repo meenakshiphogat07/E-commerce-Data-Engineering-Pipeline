@@ -6,7 +6,7 @@ from src.transformation.clean_data import clean_data
 import pandas as pd
 
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
+PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
 INPUT_FILE = PROJECT_ROOT / "data" / "raw" / "Online Retail.xlsx"
 
 def validate_data(data: pd.DataFrame) -> None:

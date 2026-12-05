@@ -1,7 +1,7 @@
 from pathlib import Path
 import boto3
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
+PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
 
 s3_BUCKET = "ecommerce-data-pipeline-meenakshi"
 
