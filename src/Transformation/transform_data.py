@@ -1,7 +1,7 @@
 
 from pathlib import Path
-from ingest_data import ingest_data
-from clean_data import clean_data
+from src.ingestion.ingest_data import ingest_data
+from src.transformation.clean_data import clean_data
 
 
 def main() -> None:
