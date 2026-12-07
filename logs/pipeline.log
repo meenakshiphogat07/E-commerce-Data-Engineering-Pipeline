@@ -1,0 +1,17 @@
+2026-12-07 21:50:50,727 - test - INFO - Pipeline started
+2026-12-07 21:50:50,729 - test - WARNING - Test warning
+2026-12-07 21:50:50,732 - test - ERROR - Test error
+2026-12-07 21:55:57,778 - __main__ - INFO - Data loaded successfully: 541909 rows and 8 columns.
+2026-12-07 22:09:53,375 - __main__ - INFO - Starting data transformation pipeline
+2026-12-07 22:10:18,952 - src.ingestion.ingest_data - INFO - Data loaded successfully: 541909 rows and 8 columns.
+2026-12-07 22:10:18,953 - __main__ - INFO - Raw data loaded successfully
+2026-12-07 22:10:18,953 - __main__ - INFO - Starting data cleaning
+2026-12-07 22:10:19,654 - src.transformation.clean_data - INFO - Data cleaning completed: 535187 rows remain.
+2026-12-07 22:10:19,654 - __main__ - INFO - Data cleaning completed
+2026-12-07 22:10:20,062 - __main__ - INFO - Saving transformed data
+2026-12-07 22:10:20,995 - __main__ - INFO - Transformed data saved successfully: data\processed\retail_cleaned.parquet
+2026-12-07 22:11:05,778 - __main__ - INFO - Loaded source data for validation: 541909 rows.
+2026-12-07 22:11:06,142 - src.transformation.clean_data - INFO - Data cleaning completed: 535187 rows remain.
+2026-12-07 22:11:06,417 - __main__ - INFO - Data quality checks completed.
+2026-12-07 22:11:06,417 - __main__ - INFO - Data validation passed.
+2026-12-07 22:11:06,418 - __main__ - WARNING - Found 2 records with negative prices.
