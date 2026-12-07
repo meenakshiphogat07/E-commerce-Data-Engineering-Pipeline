@@ -68,7 +68,8 @@ E-commerce Data Engineering Pipeline/
 │   ├── validation/
 │   ├── db_connection.py
 │   ├── create_table.py
-│   └── load_data.py
+│   ├── load_data.py
+│   └── logger_config.py
 ├── sql/
 │   └── analysis/
 ├── logs/
