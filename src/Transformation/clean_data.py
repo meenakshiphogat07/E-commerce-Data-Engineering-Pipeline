@@ -1,7 +1,4 @@
-"""Remove duplicate rows and records without a product description."""
-
 from pathlib import Path
-
 import pandas as pd
 from src.logger_config import get_logger
 

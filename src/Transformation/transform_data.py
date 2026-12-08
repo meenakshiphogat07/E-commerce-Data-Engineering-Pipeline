@@ -1,5 +1,4 @@
 from pathlib import Path
-
 from src.ingestion.ingest_data import ingest_data
 from src.logger_config import get_logger
 from src.transformation.clean_data import clean_data
