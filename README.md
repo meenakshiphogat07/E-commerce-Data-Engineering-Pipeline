@@ -59,6 +59,7 @@ Amazon S3 stores:
 
 *Project Structure*
 
+```text
 E-commerce Data Engineering Pipeline/
 ├── data/
 ├── src/
@@ -75,6 +76,7 @@ E-commerce Data Engineering Pipeline/
 ├── logs/
 ├── .gitignore
 └── README.md
+```
 
 Key Skills Demonstrated
 
